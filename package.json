@@ -13,10 +13,10 @@
   },
   "dependencies": {
     "clsx": "^2.1.1",
-    "nuxt": "4.5.2",
-    "tailwind-merge": "^3.5.0",
+    "nuxt": "4.6.4",
+    "tailwind-merge": "^3.7.1",
     "vue": "^3.5.35",
-    "vue-router": "^5.1.0"
+    "vue-router": "^5.5.1"
   },
   "devDependencies": {
     "@nuxt/eslint": "^1.15.2",
